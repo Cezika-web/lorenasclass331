@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resumo Pós-Aula — Lorena — CZK English</title>
+
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=9Cg7stCvqp-ukCgt7ZNY3mdaB0Ayu5_m3qvFrznTH3wMFEF7_LSLq1RqvB9oq4MiEDX5G1Xhm8Vw3pUBqHYkOqvVk558Y3zcazTisGHSUAoN4-8JtzgixILYYr_pet8fKGsAE1Eg4nLCO4mp_iSYRSe8UdprQkZdFW1JkJu2dC2tdL13iypa3pHG-y5XhxgsWZZgla9Eh4ix4unFdjNWoZObhbR-ytSy5nBAkR3HHplzIAcbDv7PvDr9bbBluqUcZCg7w0CeSBOgQ9rDsUXPbw" charset="UTF-8"></script><style>
+    :root{
+      --page-bg: #f4f7fa;
+      --card-bg: #fff;
+      --accent: #2f86e6;
+      --accent-dark: #1f6fd1;
+      --green: #36b37e;
+      --muted: #6b7280;
+      --border: #e6eef8;
+      --box-radius: 12px;
+      --card-width: 720px;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      padding:0;
+      background:var(--page-bg);
+      font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    .wrap{
+      min-height:100%;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      padding:48px 20px;
+    }
+
+    .card{
+      width:100%;
+      max-width:var(--card-width);
+      background:var(--card-bg);
+      border-radius:18px;
+      padding:28px;
+      box-shadow:0 6px 22px rgba(33,47,60,0.06);
+      border:1px solid rgba(15,33,64,0.03);
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:12px;
+      margin-bottom:8px;
+    }
+
+    .badge{
+      background:linear-gradient(180deg,#fff,#f2fbff);
+      border:1px solid var(--border);
+      padding:8px 12px;
+      border-radius:999px;
+      color:var(--accent);
+      font-weight:700;
+      font-size:0.85rem;
+    }
+
+    h1{
+      margin:0;
+      font-size:1.3rem;
+      color:#0f1724;
+    }
+
+    .meta{
+      color:var(--muted);
+      font-size:0.92rem;
+      margin-top:6px;
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:10px;
+      border:none;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 6px 14px rgba(47,134,230,0.12);
+    }
+
+    .btn.secondary{
+      background:#fff;
+      color:var(--accent);
+      border:1px solid var(--border);
+      box-shadow:none;
+    }
+
+    main{margin-top:18px;}
+    section{margin-top:18px;}
+
+    .panel{
+      background:#fbfdff;
+      border-radius:12px;
+      padding:16px;
+      border:1px solid var(--border);
+    }
+
+    .outline-card{
+      border-radius:10px;
+      border:1px solid var(--border);
+      padding:16px;
+      background:#fff;
+    }
+
+    .vocab-grid{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:10px;
+    }
+
+    .vocab{
+      flex:1;
+      min-width:220px;
+      border-radius:10px;
+      padding:14px;
+      border:2px solid #dfeefe;
+      background:#fff;
+    }
+
+    .vocab.green{
+      border-color:#c9f3dc;
+      background:#f5fff6;
+    }
+
+    .vocab h3{
+      margin:0;
+      font-size:1rem;
+      color:#154360;
+    }
+
+    .vocab p{
+      margin:8px 0 0 0;
+      color:var(--muted);
+      font-size:0.95rem;
+    }
+
+    .media-row{
+      display:flex;
+      gap:14px;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+
+    .media-btn{
+      background:#fff;
+      border:1px solid var(--border);
+      padding:12px 16px;
+      border-radius:10px;
+      font-weight:700;
+      color:var(--accent);
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      min-width:200px;
+      justify-content:center;
+    }
+
+    .homework{
+      background:#f3fff6;
+      border:1px solid #d7f5df;
+      border-radius:10px;
+      padding:14px;
+      margin-top:10px;
+    }
+
+    .speaking{
+      margin-top:18px;
+      padding:16px;
+      border-radius:12px;
+      background:linear-gradient(180deg,#ffffff,#fbfdff);
+      border:1px solid var(--border);
+      max-width:640px;
+    }
+
+    .speaking h2{
+      margin:0 0 10px 0;
+      font-size:1.05rem;
+      color:#0f1724;
+    }
+
+    .talk-table{
+      width:100%;
+      border-collapse:collapse;
+      border-radius:10px;
+      overflow:hidden;
+      background:#fff;
+      border:1px solid #e1e9f5;
+      font-size:0.9rem;
+    }
+
+    .talk-table th,
+    .talk-table td{
+      padding:8px 10px;
+      text-align:left;
+    }
+
+    .talk-table th{
+      background:#eef4ff;
+      color:#1b3556;
+      font-weight:700;
+      border-bottom:1px solid #dde6fa;
+    }
+
+    .row-teacher{
+      background:#e7f2ff;
+    }
+
+    .row-student{
+      background:#e8f7ef;
+    }
+
+    .talk-label{
+      font-weight:700;
+    }
+
+    .talk-percent{
+      font-weight:700;
+      color:#0f1724;
+    }
+
+    .talk-time{
+      color:var(--muted);
+    }
+
+    footer{
+      margin-top:20px;
+      color:var(--muted);
+      font-size:0.9rem;
+      text-align:center;
+    }
+
+    @media (max-width:720px){
+      .card{padding:18px;border-radius:14px;}
+      .vocab-grid{flex-direction:column;}
+      .media-row{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <article class="card" role="main">
+      <header>
+        <div>
+          <div style="display:flex;gap:10px;align-items:center;">
+            <span class="badge">PÓS-AULA</span>
+            <h1>Música, preferências musicais e reading</h1>
+          </div>
+          <div class="meta" style="margin-top:8px;">
+            <strong>Professor:</strong> César &nbsp;•&nbsp;
+            <strong>Aluno:</strong> Lorena &nbsp;•&nbsp;
+            <strong>Data:</strong> 31/03/2026
+          </div>
+        </div>
+
+        <div class="actions">
+          <a class="btn" href="#" onclick="window.print();return false;">Imprimir / Salvar PDF</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="panel">
+          <p style="margin:0;font-weight:600;color:#08325a;">
+            Resumo da aula sobre música, efeitos da música, vocabulário de leitura e revisão de estruturas importantes em inglês.
+          </p>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Resumo da Aula</h2>
+          <div class="outline-card">
+            <p style="margin:0 0 8px 0;">
+              Nesta aula, trabalhamos principalmente o tema <strong>música</strong> e seus efeitos no dia a dia. A conversa começou com perguntas sobre preferências musicais, artistas de que a aluna gosta e estilos que não gosta, como <em>heavy metal</em>. Também revisamos a ideia de frequência com <strong>once / twice / three times</strong> e praticamos frases como <em>I study English twice a week</em>.
+            </p>
+            <p style="margin:0 0 8px 0;">
+              Em seguida, entramos em um <strong>reading</strong> sobre como a música pode ajudar a relaxar, estudar, fazer exercícios e dormir melhor. Durante a leitura, houve bastante apoio de vocabulário e tradução guiada, com foco em palavras e expressões como <em>worries, however, according to research, while, right kind, classical music</em> e estruturas com <em>there is / there are</em>.
+            </p>
+            <p style="margin:0 0 8px 0;">
+              Um ponto importante da aula foi a explicação do verbo/estrutura de percepção para traduzir <strong>“parece”</strong> em inglês de acordo com o sentido envolvido. Vimos exemplos como <em>looks like</em> (visão), <em>sounds like</em> (audição), <em>smells good</em> (olfato) e <em>feels</em> (tato). Isso ajudou a mostrar que, em inglês, “parece” não é sempre a mesma palavra.
+            </p>
+            <p style="margin:0 0 8px 0;">
+              No final, a aluna respondeu perguntas de speaking sobre o que faz enquanto ouve música, em que momentos escuta música, aplicativos que usa e como a música influencia seu humor. A leitura foi elogiada ao longo da aula, com destaque para a melhora em relação a textos anteriores.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Key Vocabulary</h2>
+          <div class="vocab-grid">
+            <div class="vocab">
+              <h3>sounds like</h3>
+              <p style="margin-top:8px;font-size:0.92rem;color:var(--muted);">
+                <em>(pt) parece / soa como</em><br>
+                <small>That sounds like fun.</small>
+              </p>
+            </div>
+            <div class="vocab green">
+              <h3>while</h3>
+              <p style="margin-top:8px;font-size:0.92rem;color:var(--muted);">
+                <em>(pt) enquanto</em><br>
+                <small>I listen to music while I study.</small>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Vocabulário da aula</h2>
+          <div class="outline-card">
+            <h3 style="margin-top:0;">Vocabulário e expressões</h3>
+            <ul>
+              <li><strong>music style</strong> – estilo musical</li>
+              <li><strong>folk</strong> – música folclórica / regional</li>
+              <li><strong>heavy metal</strong> – heavy metal</li>
+              <li><strong>classical music</strong> – música clássica</li>
+              <li><strong>pop music</strong> – música pop</li>
+              <li><strong>worry / worries</strong> – preocupação / preocupações</li>
+              <li><strong>research</strong> – pesquisa</li>
+              <li><strong>according to research</strong> – de acordo com as pesquisas</li>
+              <li><strong>however</strong> – porém / mas</li>
+              <li><strong>while</strong> – enquanto</li>
+              <li><strong>right kind</strong> – tipo certo</li>
+              <li><strong>performance</strong> – desempenho</li>
+              <li><strong>relax</strong> – relaxar</li>
+              <li><strong>exercise</strong> – exercício</li>
+              <li><strong>sleep</strong> – dormir / sono</li>
+              <li><strong>free time</strong> – tempo livre</li>
+              <li><strong>clean the house</strong> – arrumar / limpar a casa</li>
+              <li><strong>favorite song</strong> – música favorita</li>
+              <li><strong>once</strong> – uma vez</li>
+              <li><strong>twice</strong> – duas vezes</li>
+              <li><strong>three times</strong> – três vezes</li>
+              <li><strong>looks like</strong> – parece (pela visão)</li>
+              <li><strong>sounds like</strong> – parece / soa (pela audição)</li>
+              <li><strong>smells good</strong> – tem um cheiro bom</li>
+              <li><strong>feel</strong> – sentir / parecer ao toque</li>
+              <li><strong>there is</strong> – há / tem (singular)</li>
+              <li><strong>there are</strong> – há / tem (plural)</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Frases modelo da aula</h2>
+          <div class="outline-card">
+            <ul>
+              <li>I study English twice a week.</li>
+              <li>That sounds like fun.</li>
+              <li>Music helps you relax after work.</li>
+              <li>I listen to music while I study.</li>
+              <li>Pop music makes me happy.</li>
+              <li>Classical music helps me relax.</li>
+              <li>Rock music helps me exercise.</li>
+              <li>I listen to music in my free time.</li>
+              <li>I use YouTube and Spotify to listen to music.</li>
+              <li>I listen to music to clean the house.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Correções importantes</h2>
+          <div class="outline-card">
+            <ul>
+              <li><strong>“twis”</strong> → <strong>twice</strong><br>Correção da pronúncia e da forma correta para “duas vezes”.</li>
+              <li><strong>I study English in the week</strong> → <strong>I study English twice a week</strong><br>Para frequência semanal, a forma mais natural é <em>a week</em>.</li>
+              <li><strong>I study while music</strong> → <strong>I listen to music while I study</strong><br>Era necessário completar a frase com verbo e sujeito de forma correta.</li>
+              <li><strong>listen music</strong> → <strong>listen to music</strong><br>O verbo <em>listen</em> normalmente pede <em>to</em>.</li>
+              <li><strong>there is / there are</strong><br>Foi reforçada a diferença entre singular e plural: <em>there is one...</em> / <em>there are two...</em>.</li>
+              <li><strong>“parece”</strong> em inglês não é sempre <strong>seems</strong><br>Dependendo do sentido, usamos <em>looks like</em>, <em>sounds like</em>, <em>smells</em> ou <em>feels</em>.</li>
+              <li><strong>research</strong> não significa “independente”<br>Na frase do texto, o sentido correto era <em>de acordo com as pesquisas</em>.</li>
+              <li><strong>however</strong> → <strong>mas / porém</strong><br>Foi retomado como conector de contraste.</li>
+              <li><strong>right kind</strong> não é “direita”<br>Nesse contexto, <em>right</em> significa “certo”, então <em>right kind of music</em> = “o tipo certo de música”.</li>
+              <li><strong>A leitura foi boa, mas ainda com pausas em vocabulário novo</strong><br>Especialmente em palavras de reading mais abstratas, como <em>while, however, according to research</em>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Transcrição &amp; Gravação</h2>
+          <div class="media-row">
+            <a class="media-btn" href="#" role="button">📄 Acessar transcrição</a>
+
+            <a
+              class="media-btn"
+              href="https://youtu.be/AAMx3zVYqTU"
+              target="_blank"
+              rel="noopener noreferrer"
+              role="button"
+              style="background:linear-gradient(180deg,#1f6fd1,#2f86e6);color:#fff;border:none;min-width:260px;"
+            >
+              🎥 Assistir gravação (acesso privado)
+            </a>
+          </div>
+        </section>
+
+        <section class="speaking" aria-label="Distribuição de fala">
+          <h2>Tempo de Fala (Talk Time)</h2>
+          <table class="talk-table">
+            <thead>
+              <tr>
+                <th>Quem falou</th>
+                <th>Porcentagem</th>
+                <th>Duração aproximada</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-teacher">
+                <td><span class="talk-label">César (Professor)</span></td>
+                <td><span class="talk-percent">70%</span></td>
+                <td class="talk-time">~35 minutos</td>
+              </tr>
+              <tr class="row-student">
+                <td><span class="talk-label">Lorena</span></td>
+                <td><span class="talk-percent">30%</span></td>
+                <td class="talk-time">~15 minutos</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2 style="margin-bottom:8px;">Homework</h2>
+          <div class="homework">
+            <p style="margin:0 0 8px 0;">
+              📌 <strong>Lição de casa (como combinado em aula):</strong>
+            </p>
+            <ul style="margin:0 0 6px 18px;padding:0;font-size:0.94rem;color:var(--muted);">
+              <li>Lembrar de ler o pós-aula de 2 a 3x na semana.</li>
+            </ul>
+          </div>
+
+          <div style="margin-top:14px;">
+            <a class="btn" href="https://wa.me" style="background:#25D366;border-radius:10px;box-shadow:none;">
+              💬 Falar comigo no WhatsApp
+            </a>
+          </div>
+        </section>
+
+      </main>
+
+      <footer>
+        <p style="margin:18px 0 0 0;color:var(--muted);font-size:0.9rem;">
+          © 2025 CZK English • Este conteúdo é exclusivo para fins educacionais. • Suporte: czkenglish@gmail.com
+        </p>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
